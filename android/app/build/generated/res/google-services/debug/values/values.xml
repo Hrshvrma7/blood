@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">1055402649069-gd4gf5rkjktglq9buciofkglaugg64cn.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">1055402649069</string>
+    <string name="google_api_key" translatable="false">AIzaSyB28EJsdMdVBCf0ZBaN5FAlqplB8oxVNeA</string>
+    <string name="google_app_id" translatable="false">1:1055402649069:android:135a5ce671414b9319b3e4</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB28EJsdMdVBCf0ZBaN5FAlqplB8oxVNeA</string>
+    <string name="google_storage_bucket" translatable="false">axeblood.firebasestorage.app</string>
+    <string name="project_id" translatable="false">axeblood</string>
+</resources>

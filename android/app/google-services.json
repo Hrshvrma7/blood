@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1055402649069",
+    "project_id": "axeblood",
+    "storage_bucket": "axeblood.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055402649069:android:135a5ce671414b9319b3e4",
+        "android_client_info": {
+          "package_name": "com.team.axeblood"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1055402649069-fbgc59u27j5feplaght67i3o5t2veoir.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.team.axeblood",
+            "certificate_hash": "1a53c71f8ff45369ea859fc71e89775c0fc5027c"
+          }
+        },
+        {
+          "client_id": "1055402649069-gd4gf5rkjktglq9buciofkglaugg64cn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB28EJsdMdVBCf0ZBaN5FAlqplB8oxVNeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1055402649069-gd4gf5rkjktglq9buciofkglaugg64cn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1055402649069-pub5gu0dkvvsrlnjt1l0gd0kon2kkti7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.axeblood"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
