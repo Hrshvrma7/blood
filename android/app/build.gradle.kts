@@ -1,35 +1,57 @@
 plugins {
     id("com.android.application")
-    id("kotlin-android")
+    id("org.jetbrains.kotlin.android")
     id("dev.flutter.flutter-gradle-plugin")
-    id("com.google.gms.google-services") // Firebase Auth
+    id("com.google.gms.google-services")
 }
 
 android {
     namespace = "com.team.axeblood"
-    compileSdk = flutter.compileSdkVersion
-    ndkVersion = "29.0.13846066"
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
-    }
-
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_11.toString()
-    }
+    compileSdk = 36 // ✅ Updated for SDK 36 support
 
     defaultConfig {
         applicationId = "com.team.axeblood"
-        minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
-        versionCode = flutter.versionCode
-        versionName = flutter.versionName
+        minSdkVersion(flutter.minSdkVersion) // ✅ Corrected syntax
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0.0"
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
     }
 
     buildTypes {
-        release {
+        getByName("debug") {
+            isMinifyEnabled = false
+            isShrinkResources = false
+        }
+
+        getByName("release") {
+            isMinifyEnabled = false
+            isShrinkResources = false
             signingConfig = signingConfigs.getByName("debug")
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    packaging {
+        resources {
+            excludes += setOf(
+                "META-INF/DEPENDENCIES",
+                "META-INF/NOTICE",
+                "META-INF/LICENSE",
+                "META-INF/LICENSE.txt",
+                "META-INF/NOTICE.txt"
+            )
         }
     }
 }
@@ -39,10 +61,11 @@ flutter {
 }
 
 dependencies {
-    // Firebase BoM for managing versions
-    implementation(platform("com.google.firebase:firebase-bom:33.1.0"))
-
-    // Firebase SDKs
-    implementation("com.google.firebase:firebase-analytics")
+    // ✅ Firebase dependencies (Bill of Materials for version alignment)
+    implementation(platform("com.google.firebase:firebase-bom:34.5.0"))
     implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-analytics")
+
+    // ✅ Kotlin standard library
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.2.0")
 }

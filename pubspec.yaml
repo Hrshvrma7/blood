@@ -7,19 +7,34 @@ version: 1.0.0+1
 environment:
   sdk: ^3.8.1
 
+
+
+#------------------Packages--------------------#
+
+
 dependencies:
+  carousel_slider: ^5.1.1
+  url_launcher: ^6.3.2
+  curved_navigation_bar: ^1.0.6
   firebase_core: ^4.0.0
   firebase_auth: ^6.0.1
   cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.1
+  image_picker: ^1.2.0
+  image_cropper: ^8.0.2
+  crop_your_image: ^2.0.0
   get: ^4.7.2
   google_sign_in: ^6.2.1
+  path_provider: ^2.1.5
   easy_localization: ^3.0.4
+  http: ^1.5.0
   flutter:
     sdk: flutter
   shared_preferences: ^2.2.2
   provider: ^6.1.1
   cupertino_icons: ^1.0.8
 
+#------------------Packages End--------------------#
 
 dev_dependencies:
   flutter_test:
@@ -40,3 +55,7 @@ flutter:
     - assets/images/axeblood_Logo.png
     - assets/images/abstract_wave.png
     - assets/icons/google_Logo.png
+    - assets/images/Banner1.png
+    - assets/images/Banner2.png
+    - assets/images/Banner3.png
+    - assets/images/Banner4.png

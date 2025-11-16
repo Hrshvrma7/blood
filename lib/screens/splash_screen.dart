@@ -33,7 +33,7 @@ class _SplashScreenState extends State<SplashScreen> {
             // ✅ Your logo
             Image.asset(
               "assets/images/axeblood_Logo.png", // <- put your logo here
-              height: 150,
+              height: 300,
             ),
             const SizedBox(height: 20),
             Text(
